@@ -1,1 +1,2 @@
 employe management notes
+employe field:id,name,salary
